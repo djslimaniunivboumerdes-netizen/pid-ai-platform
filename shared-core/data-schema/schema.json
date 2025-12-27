@@ -1,0 +1,20 @@
+{
+  "pipeline": [
+    "line",
+    "diameter",
+    "fluid",
+    "rating",
+    "from",
+    "to"
+  ],
+  "equipment": [
+    "tag",
+    "type",
+    "connections"
+  ],
+  "instrument": [
+    "tag",
+    "signal",
+    "fail"
+  ]
+}
